@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_fresh_green">#2D6A4F</color>
+    <color name="accent_leaf_light">#52B788</color>
+    <color name="bg_cream">#F7F9F6</color>
+    <color name="black">#FF000000</color>
+    <color name="primary_dark">#081C15</color>
+    <color name="primary_forest_green">#1B4332</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Waste2Harvest</string>
+    <string name="app_tagline">Turn Waste into Green Gold</string>
+    <style name="Theme.Waste2Harvest" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_forest_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
